@@ -20,6 +20,12 @@ variable "tags" {
 # Cluster
 ################################################################################
 
+variable "capacity_providers" {
+  description = "List of capacity providers to create"
+  type        = set(string)
+  default     = []
+}
+
 variable "configuration" {
   description = "The execute command configuration for the cluster"
   type = object({
